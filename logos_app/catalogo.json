@@ -1,7 +1,7 @@
 {
-  "logoAtivaId": "logo_1796605645864",
-  "logoAtivaUrl": "https:\/\/raw.githubusercontent.com\/aldov2026\/icones-clima\/main\/logos_app\/logo_1796605645864.png?v=1796605645864",
-  "atualizadoEm": 1796605665376,
+  "logoAtivaId": "logo_1796603463689",
+  "logoAtivaUrl": "https:\/\/raw.githubusercontent.com\/aldov2026\/icones-clima\/main\/logos_app\/logo_1796603463689.png?v=1796603463689",
+  "atualizadoEm": 1796607087808,
   "itens": [
     {
       "id": "logo_1796603463689",
@@ -9,13 +9,6 @@
       "url": "https:\/\/raw.githubusercontent.com\/aldov2026\/icones-clima\/main\/logos_app\/logo_1796603463689.png?v=1796603463689",
       "githubPath": "logos_app\/logo_1796603463689.png",
       "criadoEm": 1796603463689
-    },
-    {
-      "id": "logo_1796605645864",
-      "nome": "Logo 2",
-      "url": "https:\/\/raw.githubusercontent.com\/aldov2026\/icones-clima\/main\/logos_app\/logo_1796605645864.png?v=1796605645864",
-      "githubPath": "logos_app\/logo_1796605645864.png",
-      "criadoEm": 1796605645864
     }
   ]
 }
